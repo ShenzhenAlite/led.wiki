@@ -1,0 +1,6 @@
+Welcome to the led wiki!
+Shenzhen Alite Co.,Ltd is a professional manufacturer,which is specialized in the research, production and sales of led lights. We continuously provide excellent products, professional application solutions and service.
+
+With an individual 4 floors building factory of total 5000 square meters, Alite has its own SMT Department, 4 sets of high-speed SMT machines and 2 sets of Reflow Soldering machines. And also own Hardware Department,9 sets of CNC machine and 2 sets of cutter machine. We have 5 sets of automatic assembly lines and 2 sets of multifunctional aging test machines. Which are assuring the great production capability and promptly delivery time.
+
+We Insist on the concept of own independent research and sustainable development. We create a professional Research & Development Department to make high quality products, which follow the principle “Security, Stability, Prospective, Fashion”. Main products are LED Panel ,LED Tube, LED Spotlight, LED Bulb, LED PL lamps etc,with DLC,Energy Star,UL,CUL,PSE,SAA,ERP,FCC,CE,ROHS certifications.
